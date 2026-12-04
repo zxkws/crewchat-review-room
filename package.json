@@ -1,0 +1,1 @@
+{"name":"crewchat-review-room","private":true,"type":"module","scripts":{"test":"node --test","capture":"node capture.mjs","start":"python3 -m http.server 8080 --bind 127.0.0.1"}}
